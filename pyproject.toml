@@ -1,0 +1,32 @@
+[project]
+name = "self-rag-creation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shishir Negi", email = "shishirnegi00@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "docx2txt>=0.9",
+    "faiss-cpu>=1.15.1",
+    "ipykernel>=7.4.0",
+    "langchain>=1.4.7",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.7.3",
+    "langchain-groq>=1.1.3",
+    "langchain-unstructured>=1.0.1",
+    "pymupdf>=2.0",
+    "pypdf>=6.21.4",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.2.0",
+    "unstructured[docx,pdf]>=0.27.36",
+]
+
+[project.scripts]
+self-rag-creation = "self_rag_creation:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
