@@ -1,0 +1,23 @@
+[33mcommit a04a134c159dca7c8ecd7569b19dad20fc2b041b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Shishir Negi <shishirnegi00@gmail.com>
+Date:   Thu Dec 10 08:56:27 2026 +0530
+
+    Intial Rag commit
+
+ .gitignore                                         |   10 [32m+[m
+ .python-version                                    |    1 [32m+[m
+ README.md                                          |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m1823488[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../index_metadata.pickle                          |  Bin [31m0[m -> [32m55828[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m4352[m bytes
+ .../link_lists.bin                                 |  Bin [31m0[m -> [32m9588[m bytes
+ Vectordb/chroma.sqlite3                            |  Bin [31m0[m -> [32m9060352[m bytes
+ data/LLM_Agentic_AI_Mastery_Roadmapfinal.docx      |  Bin [31m0[m -> [32m27955[m bytes
+ data/Resumeibm.pdf                                 |  Bin [31m0[m -> [32m105452[m bytes
+ notebook/documentloader.ipynb                      | 1426 [32m++++[m
+ pyproject.toml                                     |   32 [32m+[m
+ requirement.txt                                    |   11 [32m+[m
+ src/self_rag_creation/__init__.py                  |    2 [32m+[m
+ uv.lock                                            | 6843 [32m++++++++++++++++++++[m
+ 16 files changed, 8325 insertions(+)
